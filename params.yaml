@@ -1,0 +1,9 @@
+train:
+  random_state: 42
+  n_estimators: 100
+  test_size: 0.2
+
+# train:
+#   random_state:42
+#   n_estimators:100
+#   test_size:0.2

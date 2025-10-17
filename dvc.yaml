@@ -1,0 +1,19 @@
+stages:
+  train_model:
+    cmd: python src/train.py
+    deps:
+    - data/breast_cancer.csv
+    - params.yaml
+    - src/train.py
+    outs:
+    - model.pkl
+
+  evaluate_model:
+    cmd: python src/evaluate.py
+    deps:
+    - data/breast_cancer.csv
+    - params.yaml
+    - model.pkl
+    - src/evaluate.py
+    outs:
+    - metrics.json
